@@ -6,7 +6,7 @@ public class Board {
 
 	private int size;
 	private Cell[][] grid;
-	private int numberOfMines;
+	private int numberOfMines; 
 	
 	public Board(int size, int numberOfMines) {
 		
