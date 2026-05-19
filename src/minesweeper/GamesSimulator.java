@@ -34,7 +34,7 @@ public class GamesSimulator {
                 }
 
                 long endTime = System.nanoTime();
-                long timeMs = (endTime - startTime) / 1_100;
+                long timeMs = (endTime - startTime) / 1_000;
 
                 int totalClicks = bot.getMoveHistory().getSize();
 
