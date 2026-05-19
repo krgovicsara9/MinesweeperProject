@@ -4,6 +4,7 @@ import java.util.Random;
 
 public class Board {
 
+	
 	private int size;
 	private Cell[][] grid;
 	private int numberOfMines; 
@@ -118,6 +119,9 @@ public class Board {
 				
 				if(neighbor.getState() == CellState.REVEALED) {
 					continue;
+				}
+				if(neighbor.getState() == CellState.FLAGGED) {
+				    continue;
 				}
 				if(neighbor.isMine()) {
 					continue;
